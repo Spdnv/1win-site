@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>1win — официальный сайт</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --bg:#020817;
+  --card:#07142c;
+  --line:#133765;
+  --blue:#1890ff;
+  --green:#11d56f;
+  --yellow:#ffe55c;
+  --text:#ffffff;
+  --muted:#9fb3d9;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:
+    radial-gradient(circle at top,#03245c 0%,#020817 35%);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+  min-height:100vh;
+  padding:18px;
+}
+
+.container{
+  width:100%;
+  max-width:430px;
+  margin:auto;
+}
+
+/* HEADER */
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:28px;
+}
+
+.left{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:800;
+  letter-spacing:-1px;
+}
+
+.logo span{
+  color:#1890ff;
+}
+
+.auth{
+  display:flex;
+  gap:10px;
+}
+
+.auth button{
+  border:none;
+  border-radius:16px;
+  padding:13px 18px;
+  font-size:14px;
+  color:#fff;
+  cursor:pointer;
+  transition:.25s;
+  font-weight:600;
+}
+
+.login{
+  background:linear-gradient(180deg,#1b9dff,#0077ff);
+  box-shadow:0 0 20px rgba(24,144,255,.28);
+}
+
+.register{
+  background:linear-gradient(180deg,#1cff88,#00c85e);
+  box-shadow:0 0 20px rgba(0,255,128,.2);
+}
+
+.auth button:hover{
+  transform:translateY(-1px);
+}
+
+/* TITLE */
+
+.title{
+  font-size:22px;
+  line-height:1.15;
+  font-weight:800;
+  color:var(--yellow);
+  letter-spacing:-0.8px;
+  margin-bottom:22px;
+}
+
+/* BONUS CARD */
+
+.bonus{
+  background:
+    linear-gradient(180deg,#0b7b65,#0b5146);
+  border:1px solid rgba(126,255,115,.35);
+  border-radius:28px;
+  padding:28px 22px;
+  text-align:center;
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.45),
+    inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+.bonus-top{
+  color:#ffe55c;
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:12px;
+}
+
+.percent{
+  font-size:68px;
+  line-height:1;
+  font-weight:800;
+  color:#00ff7f;
+  letter-spacing:-3px;
+  margin-bottom:14px;
+  text-shadow:0 0 20px rgba(0,255,128,.28);
+}
+
+.desc{
+  font-size:13px;
+  line-height:1.4;
+  color:#e9f3ff;
+  opacity:.95;
+  margin-bottom:24px;
+  font-weight:600;
+}
+
+.site-btn{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  width:210px;
+  height:74px;
+  border-radius:20px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:700;
+  background:linear-gradient(180deg,#1d9eff,#0077ff);
+  box-shadow:0 10px 30px rgba(0,119,255,.25);
+  transition:.25s;
+}
+
+.site-btn span{
+  font-size:13px;
+  opacity:.9;
+  margin-top:3px;
+}
+
+.site-btn:hover{
+  transform:translateY(-2px);
+}
+
+
+/* TABLE */
+
+.table-wrap{
+  margin-top:24px;
+  border-radius:24px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:rgba(7,20,44,.95);
+  backdrop-filter:blur(10px);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+td{
+  border-bottom:1px solid rgba(19,55,101,.85);
+  border-right:1px solid rgba(19,55,101,.85);
+  padding:18px 16px;
+  font-size:14px;
+  line-height:1.45;
+  vertical-align:top;
+}
+
+tr:last-child td{
+  border-bottom:none;
+}
+
+td:last-child{
+  border-right:none;
+}
+
+td:first-child{
+  width:44%;
+  color:#d6e4ff;
+  font-weight:600;
+}
+
+.value{
+  color:#fff;
+  opacity:.95;
+}
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+  body{
+    padding:14px;
+  }
+
+  .title{
+    font-size:20px;
+  }
+
+  .percent{
+    font-size:58px;
+  }
+
+  .download{
+    height:66px;
+    font-size:22px;
+  }
+
+  .site-btn{
+    width:190px;
+    height:68px;
+  }
+
+  td{
+    font-size:13px;
+    padding:16px 12px;
+  }
+
+  .auth button{
+    padding:12px 15px;
+    font-size:13px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+<div class="left">
+
+  <div class="logo">
+    <span>1</span>win
+  </div>
+
+</div>
+   <div class="auth">
+
+  <button
+    class="login"
+    onclick="window.location.href='https://one-vv5409.life/casino/list?open=register&p=gjzu'">
+    Вход
+  </button>
+
+  <button
+    class="register"
+    onclick="window.location.href='https://one-vv5409.life/casino/list?open=register&p=gjzu'">
+    Регистрация
+  </button>
+
+</div>
+
+  </div>
+
+  <!-- TITLE -->
+
+  <div class="title">
+    1вин — официальный сайт букмекерской конторы 1win
+  </div>
+
+  <!-- BONUS -->
+
+  <div class="bonus">
+
+    <div class="bonus-top">
+      БОНУС НА ПЕРВЫЕ 4 ДЕПОЗИТА
+    </div>
+
+    <div class="percent">
+      +600%
+    </div>
+
+    <div class="desc">
+      ВАЖНО: ПРИ РЕГИСТРАЦИИ ВЫБЕРИТЕ СПОСОБ ПОПОЛНЕНИЯ CRYPTO
+    </div>
+
+    <a href="https://one-vv5409.life/casino/list?open=register&p=gjzu" class="site-btn">
+      1WIN
+      <span>Официальный сайт</span>
+    </a>
+
+  </div>
+
+
+  <!-- TABLE -->
+
+  <div class="table-wrap">
+
+    <table>
+
+      <tr>
+        <td>✔ Владелец 1win</td>
+        <td class="value">MFI Investments Limited</td>
+      </tr>
+
+      <tr>
+        <td>🌐 Официальный сайт</td>
+        <td class="value">https://1win.pro/</td>
+      </tr>
+
+      <tr>
+        <td>✅ Начало деятельности</td>
+        <td class="value">2016 г.</td>
+      </tr>
+
+      <tr>
+        <td>✅ Лицензия</td>
+        <td class="value">Кюрасао, № 8048/JAZ 2018-040</td>
+      </tr>
+
+      <tr>
+        <td>🌍 Языковой интерфейс</td>
+        <td class="value">20+ (русский, английский, немецкий и др.)</td>
+      </tr>
+
+      <tr>
+        <td>💵 Валюта счета</td>
+        <td class="value">₽, $, €, ₸, ₴, ₺, ₹ и др.</td>
+      </tr>
+
+      <tr>
+        <td>💸 Мин. депозит</td>
+        <td class="value">100 ₽ / 1500 ₽</td>
+      </tr>
+
+      <tr>
+        <td>💳 Платежи</td>
+        <td class="value">Карты, кошельки, криптовалюта</td>
+      </tr>
+
+      <tr>
+        <td>📱 Платформа</td>
+        <td class="value">Браузер, iOS, Android</td>
+      </tr>
+
+      <tr>
+        <td>🎁 Бонусы</td>
+        <td class="value">Кэшбэк, приветственные бонусы, VIP</td>
+      </tr>
+
+      <tr>
+        <td>⚽ Спорт</td>
+        <td class="value">40+ видов спорта и киберспорт</td>
+      </tr>
+
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>
